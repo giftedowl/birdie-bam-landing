@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Birdie Bam Dojo — Learn American Mahjong one bite at a time. Interactive micro-lessons, instant feedback, and spaced repetition for iPhone and iPad." />
+  <title>Birdie Bam Dojo — Learn American Mahjong</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== Navigation ===== -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">
+        <span class="brand-emoji">🀄</span>
+        Birdie Bam Dojo
+      </a>
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== Hero ===== -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-badge">📱 Now in Beta on TestFlight</div>
+      <h1>Learn American Mahjong,<br /><span>One Bite at a Time.</span></h1>
+      <p>
+        Birdie Bam Dojo teaches you American Mahjong through bite-sized lessons,
+        instant feedback, and smart repetition — so you actually remember what you learn.
+      </p>
+      <div class="btn-group">
+        <!--
+          TODO: When the app is approved on the App Store, replace the href below with
+          the official App Store link and update the button text / badge image.
+          Current link: TestFlight beta
+        -->
+        <a
+          href="https://testflight.apple.com/join/99JPsTGf"
+          class="btn btn-gold"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          🍎&nbsp; Join the Beta on TestFlight
+        </a>
+      </div>
+      <p class="hero-note">Free to download · iPhone &amp; iPad · iOS 16+</p>
+    </div>
+  </header>
+
+  <!-- ===== Features ===== -->
+  <section class="features" aria-labelledby="features-heading">
+    <div class="section-header">
+      <h2 id="features-heading">Why Birdie Bam Dojo?</h2>
+      <p>A smarter way to go from curious beginner to confident player.</p>
+    </div>
+    <div class="features-grid">
+
+      <div class="feature-card">
+        <div class="feature-icon">🧩</div>
+        <h3>Micro-Lessons</h3>
+        <p>
+          Each lesson is short and focused, covering exactly one concept at a time.
+          No overwhelm — just clear, steady progress you can feel.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">⚡️</div>
+        <h3>Instant Feedback</h3>
+        <p>
+          Get immediate, friendly feedback on every answer so you understand
+          <em>why</em> — not just whether you got it right or wrong.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">🔁</div>
+        <h3>Spaced Repetition</h3>
+        <p>
+          The app surfaces concepts at the perfect moment to cement them in memory —
+          so your Mahjong knowledge actually sticks long-term.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== CTA Strip ===== -->
+  <section class="cta-strip" aria-labelledby="cta-heading">
+    <h2 id="cta-heading">Ready to master the tiles?</h2>
+    <p>Join the beta today and start your Mahjong journey — it's free.</p>
+    <a
+      href="https://testflight.apple.com/join/99JPsTGf"
+      class="btn btn-jade"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      🍎&nbsp; Download on TestFlight
+    </a>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+    </div>
+    <p class="footer-copy">
+      &copy; 2026 Gifted Owl Technologies, LLC. All rights reserved.
+    </p>
+  </footer>
+
+  <script>
+    const hamburger = document.querySelector('.hamburger');
+    const navMenu = document.getElementById('nav-menu');
+    hamburger.addEventListener('click', function () {
+      const expanded = this.getAttribute('aria-expanded') === 'true';
+      this.setAttribute('aria-expanded', String(!expanded));
+      navMenu.classList.toggle('open');
+    });
+    navMenu.addEventListener('click', function (e) {
+      if (e.target.tagName === 'A') {
+        hamburger.setAttribute('aria-expanded', 'false');
+        navMenu.classList.remove('open');
+      }
+    });
+  </script>
+</body>
+</html>
